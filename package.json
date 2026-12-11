@@ -33,7 +33,7 @@
     "@types/aws-lambda": "^8.10.164",
     "@types/node": "^22.20.5",
     "aws-cdk": "^2.1148.1",
-    "aws-cdk-lib": "^2.277.0",
+    "aws-cdk-lib": "^2.279.0",
     "cdk-nag": "^3.0.2",
     "constructs": "^10.8.1",
     "esbuild": "^0.28.2",
